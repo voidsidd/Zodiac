@@ -1,0 +1,30 @@
+HINDSIGHT_API_KEY=your_hindsight_key_here
+HINDSIGHT_API_URL=https://api.hindsight.vectorize.io
+HINDSIGHT_BANK_ID=axon-security
+GROQ_API_KEY=your_groq_key_here
+PORT=3000
+Product:
+  It's a SOC intelligence layer, not a camera replacement. Here's what it actually does:
+  Real use case: Your facility already has cameras, badge readers, motion sensors, door contacts — all spitting out text events
+  into a SIEM. A human analyst stares at a scrolling log and tries to remember if "Loading Dock B tailgating" happened last
+  alerts into pattern-aware incident reports with recommended actions, while keeping inference costs down by routing low-severity
+  events to cheap models.
+  Without video, it's useful for:
+  Real-time SSE streaming of analysis
+  Keyboard shortcuts
+  Actual memory pattern visualization (show the Hindsight recall graph)
+  Cost/latency sparklines
+  Result: A polished, working product that judges can interact with immediately.
+
+ we're pivoting to this
+  It's a SOC intelligence layer, not a camera replacement. Here's what it actually does:
+  Real use case: Your facility already has cameras, badge readers, motion sensors, door contacts — all spitting out text events
+  into a SIEM. A human analyst stares at a scrolling log and tries to remember if "Loading Dock B tailgating" happened last
+  Tuesday too. They can't. They burn 15 minutes cross-referencing tickets, miss the pattern, and close it as isolated.
+  Axon automates that correlation using Hindsight memory + Cascadeflow cost routing. It turns a stream of disconnected text
+  alerts into pattern-aware incident reports with recommended actions, while keeping inference costs down by routing low-severity
+  events to cheap models.
+  Without video, it's useful for:
+  Physical security teams with existing sensor/event feeds
+  Facilities running 24/7 where analyst fatigue causes missed patterns
+  Teams paying $$$ for GPT-4 on every badge swipe — Cascadeflow cuts that by 60-80%
